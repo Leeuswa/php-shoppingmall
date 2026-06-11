@@ -1,0 +1,296 @@
+/* 전체 배경 및 글꼴 */
+body {
+	font-family: 'Segoe UI', '맑은 고딕', sans-serif;
+	font-size: 13px;
+	background-color: #f4f6f9;
+	color: #2d3436;
+	margin: 0;
+	padding: 0;
+}
+
+/* 제목 스타일 */
+h4 {
+	font-weight: 700;
+	color: #2d3436;
+	border-bottom: 3px solid #0984e3;
+	padding-bottom: 8px;
+	margin-bottom: 25px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-size: 18px;
+}
+
+/* 공통 폰트 크기 */
+.myfs12 {
+	font-size: 13px !important;
+}
+
+/* 기본 파란색 버튼 */
+.mycolor1 {
+	background: linear-gradient(to right, #0984e3, #74b9ff);
+	color: #fff;
+	border: none;
+	padding: 5px 12px;
+	font-weight: 500;
+	transition: all 0.2s ease-in-out;
+}
+.mycolor1:hover {
+	background: linear-gradient(to right, #74b9ff, #0984e3);
+	color: #fff;
+}
+
+/* 수정 버튼 */
+.mybutton-blue {
+	color: #0984e3;
+	border: 1px solid #0984e3;
+	background: transparent;
+	transition: 0.2s ease-in-out;
+}
+.mybutton-blue:hover {
+	background-color: #0984e3;
+	color: #fff;
+}
+
+/* 삭제 버튼 */
+.mybutton-red {
+	color: #d63031;
+	border: 1px solid #d63031;
+	background: transparent;
+	transition: 0.2s ease-in-out;
+}
+.mybutton-red:hover {
+	background-color: #d63031;
+	color: #fff;
+}
+
+/* 테이블 스타일 */
+table.table {
+	border: 1px solid #dfe6e9;
+	border-radius: 6px;
+	overflow: hidden;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+	background-color: #fff;
+}
+table.table thead {
+	background: linear-gradient(to right, #dfe6e9, #f1f2f6);
+	font-weight: bold;
+	color: #2d3436;
+}
+table.table tbody tr:hover {
+	background-color: #f1f2f6;
+	transition: background-color 0.2s;
+}
+table td {
+	vertical-align: middle;
+	padding: 12px 10px;
+}
+
+/* 뱃지 스타일 */
+.badge {
+	font-size: 11px;
+	padding: 5px 10px;
+	border-radius: 20px;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+.badge.bg-success {
+	background-color: #00b894;
+}
+.badge.bg-danger {
+	background-color: #d63031;
+}
+.badge.bg-secondary {
+	background-color: #636e72;
+}
+
+/* 셀렉트박스, 인풋 */
+.form-select,
+input[type="text"] {
+	font-size: 13px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	padding: 5px 8px;
+	transition: border-color 0.2s, box-shadow 0.2s;
+}
+.form-select:focus,
+input[type="text"]:focus {
+	border-color: #0984e3;
+	box-shadow: 0 0 0 0.2rem rgba(9,132,227,.25);
+}
+
+/* 검색 영역 input-group */
+.input-group input {
+	border-radius: 0.375rem 0 0 0.375rem;
+}
+.input-group .btn {
+	border-radius: 0 0.375rem 0.375rem 0;
+}
+
+/* 상단 관리자 메뉴 */
+.topbar {
+	background-color: #fff;
+	padding: 20px 30px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+	margin-bottom: 25px;
+}
+
+/* 버튼 간격 */
+.btn + .btn {
+	margin-left: 6px;
+}
+
+/* 페이지바 중앙 정렬 */
+.pagebar {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 20px;
+}
+/* 전체 배경 및 글꼴 */
+body {
+	font-family: 'Segoe UI', '맑은 고딕', sans-serif;
+	font-size: 13px;
+	background-color: #f4f6f9;
+	color: #2d3436;
+	margin: 0;
+	padding: 0;
+}
+
+/* 제목 스타일 */
+h4 {
+	font-weight: 700;
+	color: #2d3436;
+	border-bottom: 3px solid #0984e3;
+	padding-bottom: 8px;
+	margin-bottom: 25px;
+	text-transform: uppercase;
+	letter-spacing: 1px;
+	font-size: 18px;
+}
+
+/* 공통 폰트 크기 */
+.myfs12 {
+	font-size: 13px !important;
+}
+
+/* 기본 파란색 버튼 */
+.mycolor1 {
+	background: linear-gradient(to right, #0984e3, #74b9ff);
+	color: #fff;
+	border: none;
+	padding: 5px 12px;
+	font-weight: 500;
+	transition: all 0.2s ease-in-out;
+}
+.mycolor1:hover {
+	background: linear-gradient(to right, #74b9ff, #0984e3);
+	color: #fff;
+}
+
+/* 수정 버튼 */
+.mybutton-blue {
+	color: #0984e3;
+	border: 1px solid #0984e3;
+	background: transparent;
+	transition: 0.2s ease-in-out;
+}
+.mybutton-blue:hover {
+	background-color: #0984e3;
+	color: #fff;
+}
+
+/* 삭제 버튼 */
+.mybutton-red {
+	color: #d63031;
+	border: 1px solid #d63031;
+	background: transparent;
+	transition: 0.2s ease-in-out;
+}
+.mybutton-red:hover {
+	background-color: #d63031;
+	color: #fff;
+}
+
+/* 테이블 스타일 */
+table.table {
+	border: 1px solid #dfe6e9;
+	border-radius: 6px;
+	overflow: hidden;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+	background-color: #fff;
+}
+table.table thead {
+	background: linear-gradient(to right, #dfe6e9, #f1f2f6);
+	font-weight: bold;
+	color: #2d3436;
+}
+table.table tbody tr:hover {
+	background-color: #f1f2f6;
+	transition: background-color 0.2s;
+}
+table td {
+	vertical-align: middle;
+	padding: 12px 10px;
+}
+
+/* 뱃지 스타일 */
+.badge {
+	font-size: 11px;
+	padding: 5px 10px;
+	border-radius: 20px;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+}
+.badge.bg-success {
+	background-color: #00b894;
+}
+.badge.bg-danger {
+	background-color: #d63031;
+}
+.badge.bg-secondary {
+	background-color: #636e72;
+}
+
+/* 셀렉트박스, 인풋 */
+.form-select,
+input[type="text"] {
+	font-size: 13px;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	padding: 5px 8px;
+	transition: border-color 0.2s, box-shadow 0.2s;
+}
+.form-select:focus,
+input[type="text"]:focus {
+	border-color: #0984e3;
+	box-shadow: 0 0 0 0.2rem rgba(9,132,227,.25);
+}
+
+/* 검색 영역 input-group */
+.input-group input {
+	border-radius: 0.375rem 0 0 0.375rem;
+}
+.input-group .btn {
+	border-radius: 0 0.375rem 0.375rem 0;
+}
+
+/* 상단 관리자 메뉴 */
+.topbar {
+	background-color: #fff;
+	padding: 20px 30px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+	margin-bottom: 25px;
+}
+
+/* 버튼 간격 */
+.btn + .btn {
+	margin-left: 6px;
+}
+
+/* 페이지바 중앙 정렬 */
+.pagebar {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-top: 20px;
+}

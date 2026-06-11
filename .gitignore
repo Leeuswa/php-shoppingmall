@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# local config / temp
+*.log
+*.tmp
+.env
+
+# backup files
+*.bak
+*.old
