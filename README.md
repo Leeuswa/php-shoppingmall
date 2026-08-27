@@ -11,6 +11,30 @@ PHP와 MariaDB를 기반으로 구현한 의류 쇼핑몰 웹 프로젝트입니
 
 ---
 
+## 화면 미리보기
+
+### 사용자 페이지
+| 메인 (상품 목록) | 상품 상세 |
+|:---:|:---:|
+| ![메인](docs/screenshots/01-main.png) | ![상품 상세](docs/screenshots/02-product-detail.png) |
+
+| 장바구니 | 로그인 |
+|:---:|:---:|
+| ![장바구니](docs/screenshots/03-cart.png) | ![로그인](docs/screenshots/05-login.png) |
+
+### 관리자 페이지
+| 상품 관리 | 주문 관리 |
+|:---:|:---:|
+| ![상품 관리](docs/screenshots/07-admin-product.png) | ![주문 관리](docs/screenshots/08-admin-order.png) |
+
+| 회원 관리 | 옵션 관리 |
+|:---:|:---:|
+| ![회원 관리](docs/screenshots/09-admin-member.png) | ![옵션 관리](docs/screenshots/10-admin-option.png) |
+
+> 화면은 `database/shop45.sql` 덤프의 예시 데이터 기준입니다.
+
+---
+
 ## 기술 스택
 
 | 구분 | 기술 |
